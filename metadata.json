@@ -1,0 +1,6 @@
+{
+  "name": "Chor Police Run",
+  "description": "चोर पुलिस रन — मंदिर से सोना चुराकर भागे चोर का पीछा करने वाला रंगीन 3D एंडलेस रनर गेम।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

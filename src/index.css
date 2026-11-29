@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    touch-action: none;
+    font-family: 'Poppins', 'Baloo 2', system-ui, sans-serif;
+  }
+}
+
+.font-display {
+  font-family: 'Baloo 2', 'Poppins', system-ui, sans-serif;
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.arcade-text-shadow {
+  text-shadow:
+    0 3px 0 rgba(15, 23, 42, 0.9),
+    0 6px 18px rgba(0, 0, 0, 0.55);
+}
+
+.glow-gold {
+  box-shadow:
+    0 0 22px rgba(250, 204, 21, 0.55),
+    0 6px 0 #b45309;
+}
+
+.glow-cyan {
+  box-shadow:
+    0 0 18px rgba(34, 211, 238, 0.45),
+    0 4px 16px rgba(15, 23, 42, 0.65);
+}
+
+.glow-siren {
+  box-shadow:
+    -6px 0 18px rgba(239, 68, 68, 0.5),
+    6px 0 18px rgba(59, 130, 246, 0.5);
+}
